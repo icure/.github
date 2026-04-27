@@ -1,42 +1,39 @@
 # iCure
 
-### About iCure
-iCure is a secured and distributed healthcare platform that helps you create apps and share data with the healthcare community.
+## About iCure
+iCure is a Swiss and Belgian company building secure infrastructure for digital health. We help healthcare innovators, from MedTech IoT teams and EHR providers to AI and patient-doctor app developers, deliver compliant, interoperable and end-to-end encrypted solutions without reinventing the wheel.
 
-To make it possible, the iCure Data Model focus on the integrity, the anonymization
-and the encryption of your data, without forgetting to make it compatible with higher level Medical Data conceptual
-Data Models (such as FHIR, Open EHR, ...).
+## Cardinal
+[Cardinal](https://cardinalsdk.com/) is our secure backend-as-a-service for health-tech. Whether you are building medical AI, medical devices, electronic health records (EHR), patient-doctor apps or interoperability solutions, Cardinal takes care of your data security, scalability and compliance, so you can focus on your business logic, AI and user interface.
 
-Thanks to this high-level model, iCure will then let you easily manage all your data in a protected way, through a series of APIs.
+Cardinal is:
+* **Secure by design**: end-to-end encryption and zero-trust architecture, so that you and your users keep full control of the data.
+* **Compliant**: ISO 27001:2022, HDS and ISO 13485 certified, ready for GDPR, MDR and NIS-2.
+* **Interoperable**: built-in FHIR support and a Data Exchange Module (DXM) covering FHIR, OMOP and IHE standards.
+* **Multiplatform**: SDKs for TypeScript, React Native, Python, Android Kotlin, Java, Swift, Flutter/Dart, Kotlin Multiplatform and Embedded C.
+* **Deployable anywhere**: cloud, on-premises or hybrid, with data residency to meet local regulations.
+* **Open source friendly**: most of our code is open and available right here.
 
-Following your needs, iCure can either be used in the Cloud or installed locally in a bare metal server or in a personal computer.
+Today, **3K+ doctors and 4M+ patients** medical data are already managed and secured on Cardinal Backend.
 
-iCure is:&#x20;
+### Getting started with Cardinal
+You can start using Cardinal by creating a free account on the [Cockpit](https://cockpit.icure.dev/), or jump straight into the [technical documentation](https://docs.icure.com/) to explore the SDKs, modules, quickstarts and boilerplate apps.
 
-* Easy to use for web and app developers.
-* Secured by an End-to-End encryption.
-* Fault-tolerant and highly scalable.
-* Compatible with the FHIR.
-* Available as an XDS registry/repository.
+### Cardinal repositories
+Most of the Cardinal projects powering Cardinal are open source and available here. The stack is mainly composed of:
 
-### iCure Open Source projects
+1. **The Cardinal Backend**, the core of the platform, also known as the Kraken (Kotlin Reactive Backend). It is composed of several modules:
+   * [Kraken Lite](https://github.com/icure/kraken-lite/): the open source version of the Kraken.
+   * [Kraken Kmehr module](https://github.com/icure/kmehr-module/): a module that handles import and export of Kmehr formats for the Belgian market, as well as the SAM medication database.
 
-Most of the iCure projects are open source and available here.
-
-iCure is constituted mainly of three parts:
-
-1. The iCure Data Stack, which is the core of the platform. It is called the Kraken (Kotlin Reactive Backend) and is composed of several modules:
-   * The [Kraken Lite](https://github.com/icure/kraken-lite/) is the Open Source version of the Kraken.
-   * [Kraken common](https://github.com/icure/kraken-common/) is the foundation layer of Kraken Lite and of the closed source Kraken Cloud.
-   * The [Kraken Kmehr module](https://github.com/icure/kmehr-module/) is a module that allows to import and export of Kmehr formats for the Belgian market as well as the SAM medication database.
-
-2. The iCure SDKs:
-   * [iCure Typescript SDKs](https://github.com/icure/icure-typescript-sdks/): the high level SDKs for web, react-native and node developers
-   * [iCure Typescript SDK](https://github.com/icure/icure-typescript-sdk/): the low level SDK for Typescript developers. It is used by the above.
-
-3. The iCure supporting projects:
-   * [async-jackson-http-client](https://github.com/icure/async-jackson-http-client/): a simple and efficient reactive HTTP client in Kotlin that uses Jackson in a reactive way for low memory usage JSON de-serialization.
-   * [Kryptom](https://github.com/icure/kryptom/): a simple and efficient multiplatform encryption library written in pure Kotlin
-   * [Krouch](https://github.com/icure/krouch/): an efficient reactive CouchDB client in Kotlin
-   * [Kmap](https://github.com/icure/kmap/): a KSP processor that generates Kotlin Mappers (à la MapStruct)
-
+2. **The Cardinal SDK**, a single multiplatform SDK designed for web, mobile, server and desktop developers:
+   * [Cardinal SDK](https://github.com/icure/cardinal-sdk), distributed on:
+     * [Maven Central](https://mvnrepository.com/artifact/com.icure/cardinal-sdk) for Kotlin and Java developers.
+     * [npm](https://www.npmjs.com/package/@icure/cardinal-sdk) for JavaScript, TypeScript, React and React Native developers.
+     * [pub.dev](https://pub.dev/packages/cardinal_sdk) for Dart and Flutter developers.
+     * [PyPi](pypi.org/project/cardinal-sdk) for Python developers.
+    
+## Other open-source project
+   * [Kryptom](https://github.com/icure/kryptom/): a simple and efficient Kotlin multiplatform encryption library integrated with the system preferred encryption libraries.
+   * [Kerberus](https://github.com/icure/kerberus/): a Kotlin Multiplatform proof-of-work captcha library, inspired by mCaptcha and built on top of Kryptom. Available on [Maven Central](https://central.sonatype.com/artifact/com.icure/kerberus), with wrappers for [Swift](https://github.com/icure/kerberus-swift), [Expo](https://github.com/icure/expo-kerberus) and [Dart](https://github.com/icure/kerberus-dart).
+   * [Krouch](https://github.com/icure/krouch/): a reactive CouchDB client in Kotlin.
